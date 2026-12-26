@@ -1,0 +1,6 @@
+08:01 INFO  shop opened
+09:05 INFO  order 1007 placed
+09:40 INFO  order 1008 placed
+12:00 WARN  disk 88% full
+16:16 INFO  order 1009 placed
+17:29 INFO  shop closed

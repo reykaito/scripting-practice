@@ -1,0 +1,7 @@
+08:00 INFO  shop opened
+09:12 ERROR mail to dana failed
+10:20 INFO  order 1003 placed
+12:45 WARN  slow query 1250ms
+14:02 ERROR checkout timeout
+14:03 ERROR checkout timeout
+17:30 INFO  shop closed

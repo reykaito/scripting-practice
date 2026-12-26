@@ -1,0 +1,5 @@
+08:00 INFO  shop opened
+09:30 WARN  disk 84% full
+10:45 INFO  order 1006 placed
+15:20 ERROR payment declined for order 1006
+17:30 INFO  shop closed
