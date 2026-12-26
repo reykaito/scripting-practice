@@ -1,0 +1,6 @@
+# servers the shop runs
+web1.example.com
+web2.example.com
+
+db1.example.com
+backup.example.net

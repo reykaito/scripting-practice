@@ -1,0 +1,8 @@
+ana 82
+ben 67
+chloe 91
+dev 74
+eva 58
+finn 88
+grace 79
+hugo 95
